@@ -37,6 +37,10 @@ My focus is the judgment around implementation: what the system should do, where
 
 [How I work with AI coding agents](https://github.com/jsconu/Ondatrace-Overview/blob/master/AI_COLLABORATION.md)
 
-## Connect
+## Let's connect
+
+**Follow me here on GitHub and I'll follow you back.** If PMO Skills is useful to you, [give it a star](https://github.com/jsconu/pmo-skills) so you hear about new skills.
+
+**I'm looking for collaborators.** If you're a project manager, PMO leader or developer building with AI agents and you'd like to help write, test or review skills, [tell me about yourself](https://github.com/jsconu/pmo-skills/issues/new?template=collaborator.yml) and I'll add you to the repo.
 
 [ondatrace.com](https://ondatrace.com) · [PMO Skills](https://github.com/jsconu/pmo-skills) · [ondatrace@ondatrace.com](mailto:ondatrace@ondatrace.com)
