@@ -1,44 +1,61 @@
 # Justin Scoville
 
-**Program & portfolio leadership · AI product development · Founder of [Ondatrace](https://ondatrace.com)**
+**Enterprise Program & Product Operations Leader | AI Enablement & Agentic Workflows | PMP, PgMP**
 
-I lead enterprise programs and build tools around the problems I encounter in delivery: fragmented information, competing priorities, and decisions that lose their context.
+I bring 15 years of experience in program management, operations and enterprise transformation to the challenge of making AI useful in everyday work. My background spans enterprise SaaS, M&A integration, customer experience, process improvement and cross-functional delivery.
 
-My background spans enterprise SaaS, M&A integration, customer experience, and operations. I've led acquisition integration programs focused on customer retention and customer self-service improvements that reduced sign-up lead time. I bring that experience to product definition, prioritization, and evaluating whether a solution works in practice.
+I combine business judgment, program governance and hands-on AI product development to connect strategy with execution. As the founder of [Ondatrace](https://ondatrace.com), I also develop open-source tools that help teams make better decisions using the systems they already have.
 
-**PMP · PgMP**
+## Enterprise leadership
 
-## Featured work
+- **Program and portfolio delivery:** Lead complex cross-functional initiatives, manage dependencies and translate strategy into execution.
+- **M&A integration:** Lead integration programs with a focus on customer continuity, retention and coordinated execution.
+- **Customer experience and operations:** Redesign customer journeys, improve self-service and simplify operational processes to reduce lead times and manual effort.
+- **AI enablement:** Translate business needs into AI workflows, define governance and evaluation criteria, and identify practical opportunities for adoption.
 
-| Project | Problem and approach | Explore |
+## Featured AI and open-source projects
+
+| Project | What it demonstrates | Explore |
 | --- | --- | --- |
-| **PMO Skills** | 25 free AI skills for project managers and PMO leaders, organised by the moment you need them: debrief a meeting, check a status report before it goes to a sponsor, trace what a slip really affects, combine status reports into a portfolio report, and follow steering decisions through to outcomes. Works from whatever you paste in. | [Skills & downloads](https://github.com/jsconu/pmo-skills) |
-| **Ondatrace** | Shared project memory for PMOs: connect evidence across tools, surface conflicting signals and cross-project consequences, and follow decisions through to outcomes. | [Product & architecture case study](https://github.com/jsconu/Ondatrace-Overview) · [Interactive demo](https://ondatrace.com/try/) |
-| **OpenScreenTime** | Family screen-time tools with calm status indicators, deliberate pauses, and visible parental modeling. Android beta; iOS parent app is an early foundation. | [Source, UI previews & setup](https://github.com/jsconu/OpenScreenTime) |
-| **Aldenhold** | An original browser strategy game inspired by *Sword of Aragon* and *Civilization*: city economies, exploration, diplomacy, and tactical battles. Playable locally; in active development. | [Source & play instructions](https://github.com/jsconu/aldenhold) |
+| **Ondatrace Delivery Agents** | Open-source AI agents for shared team memory, cross-project dependency analysis, evidence-backed risk detection and human-reviewed decisions. Includes MCP integration, self-hosting, automated tests and benchmarks. | [Source & setup](https://github.com/jsconu/ondatrace-delivery-agents) · [Interactive demo](https://ondatrace.com/try/) |
+| **PMO Skills** | 25 reusable AI skills that translate program management expertise into practical workflows for status reporting, risk analysis, change adoption, portfolio reviews and decision follow-through. | [Skills & downloads](https://github.com/jsconu/pmo-skills) |
+| **Ondatrace Product & Architecture Case Study** | Product strategy, domain modeling, evidence provenance, cross-tool coordination, responsible AI governance and evaluation design. | [Case study](https://github.com/jsconu/Ondatrace-Overview) |
+| **Personal Career Coach** | An evidence-based AI coaching workflow with configurable role rubrics, recurring reviews and a private longitudinal dashboard in supported assistants. | [Skill & setup](https://github.com/jsconu/personal-career-coach) |
 
-## Why I'm building Ondatrace
+### Other projects
+
+| Project | What it demonstrates | Explore |
+| --- | --- | --- |
+| **OpenScreenTime** | Privacy-conscious mobile product design, behavioral design and end-to-end delivery. Android beta; iOS parent app is an early foundation. | [Source, previews & setup](https://github.com/jsconu/OpenScreenTime) |
+| **Aldenhold** | Systems design, complex requirements and iterative development through an original browser strategy game. Playable prototype. | [Source](https://github.com/jsconu/aldenhold) · [Play in your browser](https://jsconu.github.io/aldenhold/) |
+
+## My approach to enterprise AI
 
 A date moves in one tool. A promise sits in someone's email. A decision gets made in a meeting and never written down. The important consequence often crosses project boundaries.
 
-Ondatrace is designed to give project managers and PMO leaders a shared, evidence-backed view of what changed, what else it affects, and what needs a decision.
+Ondatrace explores how AI can connect those signals and help teams focus on what matters without replacing their existing systems of record.
 
-**Status:** Private working prototype under active development, with design-partner validation as the next step. The public demo uses fictional initiatives to illustrate the workflow; it is not evidence of customer results.
+My approach emphasizes:
 
-[Try the demo](https://ondatrace.com/try/) · [Read the design decisions](https://ondatrace.com/decisions/) · [Product thesis](https://ondatrace.com/thesis/)
+- **Evidence before conclusions:** Make recommendations traceable to the underlying information.
+- **Human accountability:** Keep consequential decisions and actions within explicit approval boundaries.
+- **Practical adoption:** Meet people in the tools and workflows they already use.
+- **Measurable value:** Define success criteria, evaluate failure modes and validate whether a workflow improves outcomes.
 
-## How I build
+**Current status:** Delivery Agents is open source, and a hosted version is available. The public demo uses fictional initiatives. Automated tests and benchmarks support development, but real-world adoption, reliability and business outcomes still require independent validation.
 
-AI coding agents generate a significant amount of Ondatrace's implementation. I own the product definition, domain model, priorities, acceptance criteria, evaluation design, and review of the resulting behavior.
+[Try the demo](https://ondatrace.com/try/) · [Design decisions](https://ondatrace.com/decisions/) · [Product thesis](https://ondatrace.com/thesis/)
 
-My focus is the judgment around implementation: what the system should do, where human approval belongs, how it can fail, and what evidence would show that it helps.
+## How I build with AI
+
+AI coding agents generate a significant amount of implementation in my projects. I own the product definition, domain model, prioritization, acceptance criteria, operating policies, architecture review, evaluation design and review of the resulting behavior.
+
+My focus is the judgment around implementation: what the system should do, how it can fail, where human approval belongs and what evidence would demonstrate value.
 
 [How I work with AI coding agents](https://github.com/jsconu/Ondatrace-Overview/blob/master/AI_COLLABORATION.md)
 
 ## Let's connect
 
-**Follow me here on GitHub and I'll follow you back.** If PMO Skills is useful to you, [give it a star](https://github.com/jsconu/pmo-skills) so you hear about new skills.
+I'm interested in connecting with program and product operations leaders, AI practitioners, and people working on enterprise AI adoption. Feedback, real-world use cases and open-source contributions are welcome.
 
-**I'm looking for collaborators.** If you're a project manager, PMO leader or developer building with AI agents and you'd like to help write, test or review skills, [tell me about yourself](https://github.com/jsconu/pmo-skills/issues/new?template=collaborator.yml) and I'll add you to the repo.
-
-[ondatrace.com](https://ondatrace.com) · [PMO Skills](https://github.com/jsconu/pmo-skills) · [ondatrace@ondatrace.com](mailto:ondatrace@ondatrace.com)
+[Ondatrace](https://ondatrace.com) · [PMO Skills](https://github.com/jsconu/pmo-skills) · [Get in touch](mailto:ondatrace@ondatrace.com)
