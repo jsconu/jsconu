@@ -17,9 +17,8 @@ I combine business judgment, program governance and hands-on AI product developm
 
 | Project | What it demonstrates | Explore |
 | --- | --- | --- |
-| **Ondatrace Delivery Agents** | Open-source AI agents for shared team memory, cross-project dependency analysis, evidence-backed risk detection and human-reviewed decisions. Includes MCP integration, self-hosting, automated tests and benchmarks. | [Source & setup](https://github.com/jsconu/ondatrace-delivery-agents) · [Interactive demo](https://ondatrace.com/try/) |
+| **Ondatrace Delivery Agents** | Open-source AI agents for shared team memory, cross-project dependency analysis, evidence-backed risk detection and human-reviewed decisions. Includes MCP integration, self-hosting, automated tests and benchmarks. | [Source & architecture](https://github.com/jsconu/ondatrace-delivery-agents) · [Interactive demo](https://ondatrace.com/try/) |
 | **PMO Skills** | 25 reusable AI skills that translate program management expertise into practical workflows for status reporting, risk analysis, change adoption, portfolio reviews and decision follow-through. | [Skills & downloads](https://github.com/jsconu/pmo-skills) |
-| **Ondatrace Product & Architecture Case Study** | Product strategy, domain modeling, evidence provenance, cross-tool coordination, responsible AI governance and evaluation design. | [Case study](https://github.com/jsconu/Ondatrace-Overview) |
 | **Personal Career Coach** | An evidence-based AI coaching workflow with configurable role rubrics, recurring reviews and a private longitudinal dashboard in supported assistants. | [Skill & setup](https://github.com/jsconu/personal-career-coach) |
 
 ### Other projects
@@ -52,7 +51,7 @@ AI coding agents generate a significant amount of implementation in my projects.
 
 My focus is the judgment around implementation: what the system should do, how it can fail, where human approval belongs and what evidence would demonstrate value.
 
-[How I work with AI coding agents](https://github.com/jsconu/Ondatrace-Overview/blob/master/AI_COLLABORATION.md)
+[How I work with AI coding agents](https://github.com/jsconu/ondatrace-delivery-agents/blob/main/docs/AI_COLLABORATION.md)
 
 ## Let's connect
 
