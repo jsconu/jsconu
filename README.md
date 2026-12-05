@@ -19,6 +19,7 @@ I combine business judgment, program governance and hands-on AI product developm
 | --- | --- | --- |
 | **Ondatrace Delivery Agents** | Open-source AI agents for shared team memory, cross-project dependency analysis, evidence-backed risk detection and human-reviewed decisions. Includes MCP integration, self-hosting, automated tests and benchmarks. | [Source & architecture](https://github.com/jsconu/ondatrace-delivery-agents) · [Interactive demo](https://ondatrace.com/try/) |
 | **PMO Skills** | 25 reusable AI skills that translate program management expertise into practical workflows for status reporting, risk analysis, change adoption, portfolio reviews and decision follow-through. | [Skills & downloads](https://github.com/jsconu/pmo-skills) |
+| **Awesome Project Management Skills** | A curated list of AI skills for project managers, program managers, PMO leaders and Scrum Masters, from official vendor plugins to community collections. Every entry is checked against published rules. | [Browse the list](https://github.com/jsconu/awesome-project-management-skills) |
 | **Personal Career Coach** | An evidence-based AI coaching workflow with configurable role rubrics, recurring reviews and a private longitudinal dashboard in supported assistants. | [Skill & setup](https://github.com/jsconu/personal-career-coach) |
 
 ### Other projects
@@ -57,4 +58,4 @@ My focus is the judgment around implementation: what the system should do, how i
 
 I'm interested in connecting with program and product operations leaders, AI practitioners, and people working on enterprise AI adoption. Feedback, real-world use cases and open-source contributions are welcome.
 
-[Ondatrace](https://ondatrace.com) · [PMO Skills](https://github.com/jsconu/pmo-skills) · [Get in touch](mailto:ondatrace@ondatrace.com)
+[Ondatrace](https://ondatrace.com) · [PMO Skills](https://github.com/jsconu/pmo-skills) · [Awesome Project Management Skills](https://github.com/jsconu/awesome-project-management-skills) · [Get in touch](mailto:ondatrace@ondatrace.com)
