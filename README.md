@@ -42,7 +42,7 @@ My approach emphasizes:
 - **Practical adoption:** Meet people in the tools and workflows they already use.
 - **Measurable value:** Define success criteria, evaluate failure modes and validate whether a workflow improves outcomes.
 
-**Current status:** Delivery Agents is open source, and a hosted version is available. The public demo uses fictional initiatives. Automated tests and benchmarks support development, but real-world adoption, reliability and business outcomes still require independent validation.
+**Current status:** Delivery Agents is open source and free as a Claude skill on a shared SharePoint folder. Hosting is available for a fee. The public demo uses fictional initiatives. Automated tests and benchmarks support development, but real-world adoption, reliability and business outcomes still require independent validation.
 
 [Try the demo](https://ondatrace.com/try/) · [Design decisions](https://ondatrace.com/decisions/) · [Product thesis](https://ondatrace.com/thesis/)
 
