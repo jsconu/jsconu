@@ -17,6 +17,7 @@ I combine business judgment, program governance and hands-on AI product developm
 
 I launched a 60-person CX AI Champions network for Microsoft Copilot and Claude. Early adopters submitted **205 ideas**. The program estimated **$150K in time savings** against **$51K in annual costs**.
 
+- Built a Claude skill that automated **50–80% of the manual work** involved in tracking project status, schedules and risks for Paycor’s CX PMO.
 - Payroll import file processing went from **2–3 hours to 15 minutes**.
 - Creating schedules for **3,000 employees** went from **40 hours to 2 hours**.
 
