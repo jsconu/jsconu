@@ -13,6 +13,15 @@ I combine business judgment, program governance and hands-on AI product developm
 - **Customer experience and operations:** Redesign customer journeys, improve self-service and simplify operational processes to reduce lead times and manual effort.
 - **AI enablement:** Translate business needs into AI workflows, define governance and evaluation criteria, and identify practical opportunities for adoption.
 
+## AI delivery results at Paycor
+
+I launched a 60-person CX AI Champions network for Microsoft Copilot and Claude. Early adopters submitted **205 ideas**. The program estimated **$150K in time savings** against **$51K in annual costs**.
+
+- Payroll import file processing went from **2–3 hours to 15 minutes**.
+- Creating schedules for **3,000 employees** went from **40 hours to 2 hours**.
+
+[See the workflow results and how I would measure sustained adoption](https://github.com/jsconu/enterprise-ai-delivery-portfolio/blob/main/case-studies/cx-ai-enablement.md).
+
 ## Featured AI and open-source projects
 
 | Project | What it demonstrates | Explore |
