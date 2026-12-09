@@ -1,6 +1,6 @@
 # Justin Scoville
 
-**Enterprise Program & Product Operations Leader | AI Enablement & Agentic Workflows | PMP, PgMP**
+**Enterprise Program & Product Operations Leader | AI Enablement & Agentic Workflows | PMP**
 
 I bring 15 years of experience in program management, operations and enterprise transformation to the challenge of making AI useful in everyday work. My background spans enterprise SaaS, M&A integration, customer experience, process improvement and cross-functional delivery.
 
