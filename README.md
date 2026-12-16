@@ -25,6 +25,8 @@ I launched a 60-person CX AI Champions network for Microsoft Copilot and Claude.
 
 ## Featured AI and open-source projects
 
+[![PMO Skills filtered downloads](https://raw.githubusercontent.com/jsconu/Ondatrace-Overview/master/ai-skills/pmo-downloads.svg)](https://github.com/jsconu/pmo-skills "GitHub file downloads with likely bulk tests excluded") [![Ondatrace Delivery Agents filtered downloads](https://raw.githubusercontent.com/jsconu/Ondatrace-Overview/master/ai-skills/agents-downloads.svg)](https://github.com/jsconu/ondatrace-delivery-agents "GitHub file downloads with likely bulk tests excluded")
+
 | Project | What it demonstrates | Explore |
 | --- | --- | --- |
 | **Ondatrace Delivery Agents** | Open-source AI agents for shared team memory, cross-project dependency analysis, evidence-backed risk detection and human-reviewed decisions. Includes MCP integration, self-hosting, automated tests and benchmarks. | [Source & architecture](https://github.com/jsconu/ondatrace-delivery-agents) · [Interactive demo](https://ondatrace.com/try/) |
