@@ -6,6 +6,17 @@ I bring 15 years of experience in program management, operations and enterprise 
 
 I combine business judgment, program governance and hands-on AI product development to connect strategy with execution. As the founder of [Ondatrace](https://ondatrace.com), I also develop open-source tools that help teams make better decisions using the systems they already have.
 
+## Work history
+
+| Organization | Roles | Focus |
+| --- | --- | --- |
+| Paycor, a Paychex company | Principal Project Manager · Sep 2022–present | Led customer support AI strategy and delivered a Salesforce onboarding portal that cut lead time by 40%. |
+| [Ondatrace](https://ondatrace.com) · Independent venture | Founder & Product Lead · 2026–present | Build open-source agents that flag conflicting project updates and show the evidence behind recommendations. |
+| CoBank | Director, Process Management · Jan–Sep 2022<br>Manager, Process Management · Feb 2020–Dec 2021 | Built a three-person team and reduced active processing time by 80% for a loan origination workflow. |
+| Pearson | Director, Program Management · Mar 2019–Feb 2020<br>Senior Project Manager · Apr 2018–Mar 2019<br>Project Manager · May 2015–Apr 2018 | Managed enterprise SaaS implementations and led go-to-market process design across a software portfolio. |
+| Colorado Department of Human Services | Staff Development Supervisor · Sep 2014–May 2015 | Staff development and supervision |
+| Arapahoe/Douglas Works! | Program Supervisor · Dec 2011–Sep 2014 | Managed 11 direct reports. |
+
 ## Enterprise leadership
 
 - **Program and portfolio delivery:** Lead complex cross-functional initiatives, manage dependencies and translate strategy into execution.
