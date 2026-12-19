@@ -82,4 +82,4 @@ My focus is the judgment around implementation: what the system should do, how i
 
 I'm interested in connecting with program and product operations leaders, AI practitioners, and people working on enterprise AI adoption. Feedback, real-world use cases and open-source contributions are welcome.
 
-[Ondatrace](https://ondatrace.com) · [PMO Skills](https://github.com/jsconu/pmo-skills) · [Awesome Project Management Skills](https://github.com/jsconu/awesome-project-management-skills) · [Get in touch](mailto:ondatrace@ondatrace.com)
+[Ondatrace](https://ondatrace.com) · [PMO Skills](https://github.com/jsconu/pmo-skills) · [Awesome Project Management Skills](https://github.com/jsconu/awesome-project-management-skills) · [LinkedIn](https://www.linkedin.com/in/justinscoville/) · [Get in touch](mailto:ondatrace@ondatrace.com)
