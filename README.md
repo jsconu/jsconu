@@ -41,6 +41,7 @@ I launched a 60-person CX AI Champions network for Microsoft Copilot and Claude.
 | Project | What it demonstrates | Explore |
 | --- | --- | --- |
 | **Ondatrace Delivery Agents** | Open-source AI agents for shared team memory, cross-project dependency analysis, evidence-backed risk detection and human-reviewed decisions. Includes MCP integration, self-hosting, automated tests and benchmarks. | [Source & architecture](https://github.com/jsconu/ondatrace-delivery-agents) · [Interactive demo](https://ondatrace.com/try/) |
+| **Ondatrace Org Agents** (early access) | Open-source work hubs for any role, set up by telling Claude what you're responsible for. When someone approves an update, the people it affects can see what changed and what they need to do next. | [Source & setup](https://github.com/jsconu/ondatrace-work-agents) · [Interactive demo](https://ondatrace.com/try-org/) |
 | **PMO Skills** | 25 reusable AI skills that translate program management expertise into practical workflows for status reporting, risk analysis, change adoption, portfolio reviews and decision follow-through. | [Skills & downloads](https://github.com/jsconu/pmo-skills) |
 | **Awesome Project Management Skills** | A curated list of AI skills for project managers, program managers, PMO leaders and Scrum Masters, from official vendor plugins to community collections. Every entry is checked against published rules. | [Browse the list](https://github.com/jsconu/awesome-project-management-skills) |
 | **Personal Career Coach** | An evidence-based AI coaching workflow with configurable role rubrics, recurring reviews and a private longitudinal dashboard in supported assistants. | [Skill & setup](https://github.com/jsconu/personal-career-coach) |
@@ -65,7 +66,7 @@ My approach emphasizes:
 - **Practical adoption:** Meet people in the tools and workflows they already use.
 - **Measurable value:** Define success criteria, evaluate failure modes and validate whether a workflow improves outcomes.
 
-**Current status:** Delivery Agents is open source and free as a Claude skill on a shared SharePoint folder. Hosting is available for a fee. The public demo uses fictional initiatives. Automated tests and benchmarks support development, but real-world adoption, reliability and business outcomes still require independent validation.
+**Current status:** Delivery Agents is open source and free as a Claude skill on a shared SharePoint folder. Hosting is available for a fee. Org Agents is an early build, also open source and free as a Claude skill. The public demos use fictional data. Automated tests and benchmarks support development, but real-world adoption, reliability and business outcomes still require independent validation.
 
 [Try the demo](https://ondatrace.com/try/) · [Design decisions](https://ondatrace.com/decisions/) · [Product thesis](https://ondatrace.com/thesis/)
 
